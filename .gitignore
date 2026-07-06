@@ -1,0 +1,15 @@
+src/videoshort/
+
+# Browser profiles / temp state
+code/playwright_chrome_data/
+code/extract.html
+code/fb_state.json
+code/_playwright_fb_profile/
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated/transient
+*.mp4
+*.part
