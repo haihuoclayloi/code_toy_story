@@ -13,3 +13,4 @@ __pycache__/
 # Generated/transient
 *.mp4
 *.part
+*.txt

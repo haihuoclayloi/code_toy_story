@@ -10,8 +10,8 @@ sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 from playwright.sync_api import sync_playwright
 
-OUTPUT_DIR = r"D:\toystory\src\videoshort\mangobebe"
-REELS_URL = "https://www.facebook.com/mangobebe.official/reels/"
+OUTPUT_DIR = r"D:\toystory\src\videoshort\Taphochobe1"
+REELS_URL = "https://www.facebook.com/Taphochobe1.official/reels/"
 URLS_FILE = os.path.join(r"D:\toystory\src\videoshort", "reel_urls.json")
 COOKIES_FILE = os.path.join(r"D:\toystory\src\videoshort", "fb_cookies.txt")
 PLAYWRIGHT_PROFILE = os.path.join(r"D:\toystory\src\videoshort", "_playwright_fb_profile")

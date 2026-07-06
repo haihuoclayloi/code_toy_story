@@ -5,7 +5,7 @@ import re
 import webbrowser
 import time
 
-FACEBOOK_REELS_URL = "https://www.facebook.com/tiemsachkawi/reels/"
+FACEBOOK_REELS_URL = "https://www.facebook.com/tiemsachTaphochobe1/reels/"
 OUTPUT_DIR = r"D:\toystory\src\videoshort"
 URLS_FILE = os.path.join(OUTPUT_DIR, "reel_urls.json")
 

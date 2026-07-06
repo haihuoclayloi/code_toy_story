@@ -5,7 +5,7 @@ import json
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
-OUTPUT_DIR = r"D:\toystory\src\videoshort\mangobebe"
+OUTPUT_DIR = r"D:\toystory\src\videoshort\Taphochobe1"
 URLS_FILE = os.path.join(r"D:\toystory\src\videoshort", "reel_urls.json")
 COOKIES_FILE = os.path.join(r"D:\toystory\src\videoshort", "fb_cookies.txt")
 

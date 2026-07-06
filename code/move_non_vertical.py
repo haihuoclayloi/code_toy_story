@@ -7,7 +7,7 @@ import shutil
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
-BASE_DIR = r"D:\toystory\src\videoshort\mangobebe"
+BASE_DIR = r"D:\toystory\src\videoshort\Taphochobe1"
 DEST_DIR = os.path.join(BASE_DIR, "not_9x16")
 os.makedirs(DEST_DIR, exist_ok=True)
 

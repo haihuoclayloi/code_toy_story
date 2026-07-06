@@ -2,7 +2,7 @@ import os
 import sys
 import yt_dlp
 
-FACEBOOK_REELS_URL = "https://www.facebook.com/tiemsachkawi/reels/"
+FACEBOOK_REELS_URL = "https://www.facebook.com/tiemsachTaphochobe1/reels/"
 OUTPUT_DIR = r"D:\toystory\src\videoshort"
 DEFAULT_COOKIES = os.path.join(OUTPUT_DIR, "fb_cookies.txt")
 
